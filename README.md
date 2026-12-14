@@ -2,6 +2,7 @@
 
 A clean weather app with live conditions, a 24-hour temperature chart and a 7-day forecast. Made by **Biswesh Dash**.
 
+**Live demo:** https://YOUR-USERNAME.github.io/skynote-weather/
 
 ## Features
 
@@ -34,4 +35,3 @@ SkyNote runs in any current browser (Chrome, Edge, Firefox, Safari, Brave) on Wi
 ## License
 
 MIT, Copyright (c) Biswesh Dash. Weather data by Open-Meteo (CC BY 4.0).
-
