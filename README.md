@@ -2,7 +2,6 @@
 
 A clean weather app with live conditions, a 24-hour temperature chart and a 7-day forecast. Made by **Biswesh Dash**.
 
-**Live demo:** https://YOUR-USERNAME.github.io/skynote-weather/
 
 ## Features
 
